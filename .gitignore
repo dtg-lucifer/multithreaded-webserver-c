@@ -1,7 +1,6 @@
 # Build directories
 /build/
 /CMakeFiles/
-/Makefile
 /CMakeCache.txt
 /cmake_install.cmake
 
@@ -27,7 +26,7 @@ compile_commands.json
 
 # Cache
 .cache/
-.bin/
+bin/
 
 # Test outputs
 /test/output/
